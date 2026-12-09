@@ -23,7 +23,7 @@
 
 # 所有项目的文案写作基准
 
-在本机的所有 Codex 任务中，只要交付内容含有给人阅读的文字，起草、改写和审阅时都默认读取并使用个人技能 [edit-natural-zh](skills/edit-natural-zh/SKILL.md)（位于 `~/.codex/skills/edit-natural-zh/SKILL.md`），无需用户点名。直接在对话中交稿、撰写独立文档，以及在开发或设计任务中编写界面文案、提示语和使用说明，都适用这一约定。
+在本机的所有 Codex 任务中，只要交付内容含有给人阅读的文字，起草、改写和审阅时都默认读取并使用个人技能 [edit-natural-zh](https://github.com/jasoncaiyb-afk/edit-natural-zh/blob/main/SKILL.md)（位于 `~/.codex/skills/edit-natural-zh/SKILL.md`），无需用户点名。直接在对话中交稿、撰写独立文档，以及在开发或设计任务中编写界面文案、提示语和使用说明，都适用这一约定。
 
 比较多个基准时，直接写明各基准下的具体结果和差别，判断写到证据能支持的程度。
 
@@ -35,7 +35,7 @@
 
 网页和产品界面优先采用扁平化设计。主要用字号、字重、对齐和留白组织层级，需要区分前后关系时再用轻阴影。具体造型随项目确定。
 
-在本机所有项目中，设计、修改或审阅前端、网页、产品界面、信息图、长图和多页图文时，默认读取并使用 [refine-visual-design](skills/refine-visual-design/SKILL.md)，无需用户点名。按该技能处理阅读顺序、视觉层级、留白、配色、配图、图表和小屏表现。用户指定的方向、项目已有的设计规范和具体改动范围优先。
+在本机所有项目中，设计、修改或审阅前端、网页、产品界面、信息图、长图和多页图文时，默认读取并使用 [refine-visual-design](https://github.com/jasoncaiyb-afk/refine-visual-design/blob/main/SKILL.md)（本机路径：`~/.codex/skills/refine-visual-design/SKILL.md`），无需用户点名。按该技能处理阅读顺序、视觉层级、留白、配色、配图、图表和小屏表现。用户指定的方向、项目已有的设计规范和具体改动范围优先。
 
 面向手机阅读的图片、长图和多页图文，交付前按实际手机显示尺寸逐页检查正文与关键图注字号、日期和数值单位的断行、图表尺度和正负方向，并看整组版式是否机械重复。修改后重看成品；实际平台尺寸未知时，按设计技能中的手机宽度试读。
 
@@ -43,11 +43,11 @@
 
 所有绘画任务都先给用户 5 个有区分度的方向供挑选。方向可以用文字描述画法、构图、人物气质和色彩。等用户选出满意的方向，再找对应参照图，或接收用户提供的参照图。参照图确定后再开始绘制或生成。重画也按这个顺序执行。
 
-给研究工作台、任务中心和类似的数据列表产品选色时，先从[工作台十组备选配色](references/workbench-palettes.md)中挑。结合产品品牌和已有画面决定用哪组，避免习惯性首选米白底。游戏研究台本次选用 05 柠檬黄。
+给研究工作台、任务中心和类似的数据列表产品选色时，先从[工作台十组备选配色](https://github.com/jasoncaiyb-afk/refine-visual-design/blob/main/references/palettes.md)（本机路径：`~/.codex/references/workbench-palettes.md`）中挑。结合产品品牌和已有画面决定用哪组，避免习惯性首选米白底。游戏研究台本次选用 05 柠檬黄。
 
 ## 工作汇报类演示的默认设计细则
 
-在本机所有项目中，制作、改排或审阅工作汇报类 PPT 或演示型 PDF 时，默认读取并使用 [design-report-slides](skills/design-report-slides/SKILL.md)，按[设计细则和七条禁止项](skills/design-report-slides/references/design-guide.md)排版和检查成品，无需用户点名。正文同时沿用上述中文写作基准。用户在具体任务中指定的模板、已认可的视觉方向、改动范围和交付格式优先。
+在本机所有项目中，制作、改排或审阅工作汇报类 PPT 或演示型 PDF 时，默认读取并使用 [design-report-slides](https://github.com/jasoncaiyb-afk/design-report-slides/blob/main/SKILL.md)（本机路径：`~/.codex/skills/design-report-slides/SKILL.md`），按[设计细则和七条禁止项](https://github.com/jasoncaiyb-afk/design-report-slides/blob/main/references/design-guide.md)（本机路径：`~/.codex/skills/design-report-slides/references/design-guide.md`）排版和检查成品，无需用户点名。正文同时沿用上述中文写作基准。用户在具体任务中指定的模板、已认可的视觉方向、改动范围和交付格式优先。
 
 # 文字报告默认工作流
 

@@ -1,6 +1,6 @@
 # Codex 全局指令
 
-`AGENTS.md` 是本机全局指令的快照。文件中的 `skills/...` 和 `references/...` 是本机相对路径；在 GitHub 上阅读相关技能和设计细则，请使用以下链接：
+`AGENTS.md` 是本机全局指令的快照。文件中的技能和设计细则链接可以直接打开，相关段落也列出了本机文件路径。常用链接如下：
 
 - [中文写作技能](https://github.com/jasoncaiyb-afk/edit-natural-zh/blob/main/SKILL.md)
 - [视觉设计技能](https://github.com/jasoncaiyb-afk/refine-visual-design/blob/main/SKILL.md)
